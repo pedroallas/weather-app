@@ -1,0 +1,140 @@
+/* Definição de Variáveis de Cor e Fontes */
+:root {
+  --background-color: #eef1f5;
+  --container-bg: #ffffff;
+  --primary-blue: #3a86ff;
+  --dark-text: #2b2d42;
+  --light-text: #8d99ae;
+  --error-red: #d90429;
+  --border-color: #dbe2e9;
+  --font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Reset Básico e Estilos Globais */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--dark-text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+/* Contêiner Principal */
+.weather-container {
+  width: 90%;
+  max-width: 450px;
+  background-color: var(--container-bg);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.logo-padevs {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 1px;
+}
+
+.logo-padevs img {
+  max-width: 100%;
+  height: auto;
+  width: 24rem;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Formulário de Busca */
+#city-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+#city-input {
+  flex-grow: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+#city-input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(58, 134, 255, 0.2);
+}
+
+button[type="submit"] {
+  border: none;
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #2b6dce;
+}
+
+/* Seção de Resultado do Clima (Estilos para Conteúdo Dinâmico) */
+#weather-result {
+  min-height: 150px; /* Garante espaço para o conteúdo não "pular" */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.weather-info h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.weather-info .weather-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.weather-info .temperature {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.weather-info .description {
+  font-size: 18px;
+  color: var(--light-text);
+  text-transform: capitalize;
+}
+
+/* Estilos para Mensagens de Feedback (Loading, Erro, Inicial) */
+.feedback-message {
+  font-size: 18px;
+  color: var(--light-text);
+}
+
+.error-message {
+  font-size: 18px;
+  color: var(--error-red);
+  font-weight: bold;
+}

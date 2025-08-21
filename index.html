@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplicativo de Clima</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="weather-container">
+      <div class="logo-padevs">
+        <img src="/img/logo-padevs.svg" alt="logo-padevs" />
+      </div>
+      <h1>Previsão do Tempo</h1>
+      <form id="city-form">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Digite o nome da cidade"
+          autocomplete="off"
+        />
+        <button type="submit">Buscar</button>
+      </form>
+      <div id="weather-result"></div>
+    </main>
+  </body>
+</html>
